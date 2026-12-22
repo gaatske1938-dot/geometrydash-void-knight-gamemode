@@ -1,0 +1,9 @@
+{
+    "geode": "5.11.2",
+    "gd": { "win": "2.2081", "android": "2.2081" },
+    "version": "v1.0.0",
+    "id": "player.slam-gamemode",
+    "name": "Slam Gamemode",
+    "developer": "Player",
+    "description": "Places a custom slam gamemode in the editor using normal objects."
+}
